@@ -34,7 +34,7 @@ h1 {
     opacity: 0.4;
     transition: 0.3s;
 }
-.like:houver {
+.like:hover {
     border-color: lightblue;
     transform: scale(1.2);
 }
